@@ -233,14 +233,14 @@
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/live2d-widget/demo/login.html</loc>
+    <loc>https://blog.distjr.top/live2d-widget/demo/demo.html</loc>
     
     <lastmod>2024-02-26</lastmod>
     
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/live2d-widget/demo/demo.html</loc>
+    <loc>https://blog.distjr.top/live2d-widget/demo/login.html</loc>
     
     <lastmod>2024-02-26</lastmod>
     
@@ -291,6 +291,27 @@
 
   
   <url>
+    <loc>https://blog.distjr.top/tags/%E5%B0%8F%E8%AF%B4/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.distjr.top/tags/%E7%9F%AD%E7%AF%87/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.distjr.top/tags/2024/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.distjr.top/tags/%E6%97%A5%E8%AE%B0/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
@@ -326,27 +347,6 @@
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/tags/%E5%B0%8F%E8%AF%B4/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/%E7%9F%AD%E7%AF%87/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/2024/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.distjr.top/tags/%E9%A2%98%E8%A7%A3/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
@@ -368,7 +368,21 @@
   </url>
   
   <url>
+    <loc>https://blog.distjr.top/tags/%E5%85%B3%E4%BA%8E/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.distjr.top/tags/%E5%9B%BE%E8%AE%BA/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.distjr.top/tags/2025/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -389,42 +403,7 @@
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/tags/2025/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/%E5%85%B3%E4%BA%8E/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.distjr.top/tags/2023/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/KeepOpen/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/Galgame-Maker/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.distjr.top/tags/Galgame-Maker-Framework/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
@@ -472,7 +451,35 @@
     <priority>0.6</priority>
   </url>
   
+  <url>
+    <loc>https://blog.distjr.top/tags/KeepOpen/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.distjr.top/tags/Galgame-Maker/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.distjr.top/tags/Galgame-Maker-Framework/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
 
+  
+  <url>
+    <loc>https://blog.distjr.top/categories/%E6%96%87%E9%9B%86/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
   
   <url>
     <loc>https://blog.distjr.top/categories/%E6%97%A5%E8%AE%B0/</loc>
@@ -489,13 +496,6 @@
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/categories/%E6%96%87%E9%9B%86/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.distjr.top/categories/OI/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
@@ -503,14 +503,14 @@
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/categories/%E7%95%AA%E8%AF%84/</loc>
+    <loc>https://blog.distjr.top/categories/%E5%85%B3%E4%BA%8E/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://blog.distjr.top/categories/%E5%85%B3%E4%BA%8E/</loc>
+    <loc>https://blog.distjr.top/categories/%E7%95%AA%E8%AF%84/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
